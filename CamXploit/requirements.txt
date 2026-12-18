@@ -1,0 +1,2 @@
+# CamXploit Audit 2.0: apenas biblioteca padrão Python 3.
+# Não existem pacotes externos a instalar ou hashes de distribuições a verificar.
