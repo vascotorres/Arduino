@@ -1,0 +1,29 @@
+[
+  {
+    "nome": "Câmara de demonstração A",
+    "modelo": "MODELO-FICTICIO-A",
+    "firmware": "1.0",
+    "firmware_atualizado": true,
+    "senha_unica": true,
+    "acesso_remoto": false,
+    "upnp": false
+  },
+  {
+    "nome": "Câmara de demonstração B",
+    "modelo": "MODELO-FICTICIO-B",
+    "firmware": "0.9",
+    "firmware_atualizado": false,
+    "senha_unica": null,
+    "acesso_remoto": false,
+    "upnp": false
+  },
+  {
+    "nome": "Câmara de demonstração C",
+    "modelo": "MODELO-FICTICIO-C",
+    "firmware": "Desconhecido",
+    "firmware_atualizado": null,
+    "senha_unica": true,
+    "acesso_remoto": true,
+    "upnp": true
+  }
+]
